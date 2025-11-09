@@ -1,0 +1,10 @@
+{
+  "public": true,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/tailwind", "destination": "/index.html" },
+    { "source": "/bootstrap", "destination": "/bootstrap.html" },
+    { "source": "/pdf", "destination": "/analisis.pdf" },
+    { "source": "/analisis", "destination": "/analisis.pdf" }
+  ]
+}
